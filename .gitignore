@@ -1,5 +1,8 @@
 data/
 model_repository/
 __pycache__/
+*.pth
 *.out
 *.sbatch
+config.bat
+node_modules
