@@ -7,3 +7,5 @@ cocoapi/
 build/
 /datasets
 log.txt
+config.bat
+node_modules
